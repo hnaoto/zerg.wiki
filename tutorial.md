@@ -26,3 +26,18 @@ I. create a context_processors.py under /yourapp directory
 You could put context_processors.py in other directories but it would be easy to keep everything organized if you put context_processors.py in the same folder as veiws.py 's.
 
 
+
+
+
+II. Import 
+
+```
+from .models import Foo
+
+def foo(request):
+  # you might need this line for unit tests
+  if request.user.is_authenticated and request.user.is_active: 
+    count = len(Foo.objects.filter(user = request.user))
+    return {"foo_count" :count} 
+```
+  
