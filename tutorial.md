@@ -1,7 +1,7 @@
 ##How to create "global variable" in Django templates
 
 
-In the scenario where multiple templates use the same variable, it is tedious to pass the same variable again and again from different functions in views.py 
+* In the scenario where multiple templates use the same variable, it is tedious to pass the same variable again and again from different functions in views.py 
 
 
 
@@ -11,14 +11,14 @@ In the scenario where multiple templates use the same variable, it is tedious to
 
 
 
-The basic mechanics of creating "global variable" in templates is to writing customized context processor. 
+* The basic mechanics of creating "global variable" in templates is to writing customized context processor. 
 
 
 
 ##How to create your own context-processor 
 
 
-I. create a context_processors.py under /yourapp directory
+* create a context_processors.py under /yourapp directory
 
 
 
@@ -29,7 +29,7 @@ You could put context_processors.py in other directories but it would be easy to
 
 
 
-II. Import 
+* Import 
 
 ```
 from .models import Foo
@@ -41,3 +41,7 @@ def foo(request):
     return {"foo_count" :count} 
 ```
   
+The example above is returning the number of object Foo connected with certain user. 
+
+
+
