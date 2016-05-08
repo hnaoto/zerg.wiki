@@ -9,6 +9,8 @@ In the scenario where multiple templates use the same variable, it is tedious to
 
 
 
+
+
 The basic mechanics of creating "global variable" in templates is to writing customized context processor. 
 
 
@@ -16,14 +18,11 @@ The basic mechanics of creating "global variable" in templates is to writing cus
 ##How to create your own context-processor 
 
 
-I. create a context_processors.py under /yourapp directory(settings.py)
+I. create a context_processors.py under /yourapp directory
 
 
 
 
-
-
-
-PS: You could put context_processors.py in other directory but it would be easy to configure the path later if you put context_processors.py in the same folder as settings.py 's.
+You could put context_processors.py in other directories but it would be easy to keep everything organized if you put context_processors.py in the same folder as veiws.py 's.
 
 
